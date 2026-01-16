@@ -1,0 +1,52 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: darkgrey;
+    margin: 0;
+    padding: 1.5rem;
+}
+
+main {
+    background-color: white;
+    width: 50%;
+    margin: 2rem auto;
+    padding: 1rem 1rem;
+
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    grid-template-areas: 
+    'head head' 
+    'sum im'
+    'ski im'
+    'foot im';
+}
+
+h1 {
+    text-align: center;
+}
+
+p, ul, a {
+    font-size: 1.1rem;
+}
+
+header {
+    grid-area: head;
+}
+
+#summary {
+    grid-area: sum;
+}
+
+#skills {
+    grid-area: ski;
+}
+
+img {
+    grid-area: im;
+}
+
+footer {
+    grid-area: foot;
+}
