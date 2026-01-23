@@ -1,16 +1,18 @@
-* {
-    box-sizing: border-box;
+:root {
+    background-color: darkgrey;
+    padding: 2rem;
 }
 
 body {
-    background-color: darkgrey;
     margin: 0;
-    padding: 1.5rem;
+    font-family: Calibri,Candara,Segoe,Segoe UI,Optima,Arial,sans-serif;
+    line-height: normal;
+    letter-spacing: 1px;
 }
 
 main {
-    background-color: white;
-    width: 50%;
+    max-width: 80%;
+    background-color: rgb(227, 226, 226);
     margin: 2rem auto;
     padding: 1rem 1rem;
 
@@ -19,16 +21,27 @@ main {
     grid-template-areas: 
     'head head' 
     'sum im'
+    'edu im'
     'ski im'
     'foot im';
 }
 
 h1 {
     text-align: center;
+    font-size: 40px;
 }
 
 p, ul, a {
-    font-size: 1.1rem;
+    font-size: 20px;
+}
+
+a:hover {
+    background-color: yellow;
+    font-size: 21px;
+}
+
+a:focus {
+    color: blue;
 }
 
 header {
@@ -39,14 +52,39 @@ header {
     grid-area: sum;
 }
 
+#education {
+    grid-area: edu;
+}
+
 #skills {
     grid-area: ski;
 }
 
 img {
     grid-area: im;
+    margin-left: 50px;
+    width: 75%;
+    border: 1px solid black;
+    border-radius: 25px;
+    box-shadow: 5px 5px 5px 5px;
 }
 
 footer {
     grid-area: foot;
+}
+
+@media screen and (min-width: 600px) and (max-width: 768px) {
+    main {
+        max-width: 50%;
+        letter-spacing: normal;
+        display: grid;
+        grid-template-columns: 2fr 2fr;
+        grid-template-areas: 
+        'head head'
+        'im im'
+        'sum sum'
+        'edu edu'
+        'ski ski'
+        'foot foot';
+    }
 }
